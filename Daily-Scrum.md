@@ -1,4 +1,3 @@
-## Sprint1
 <details>
 <summary><b>Sprint1</b></summary>
 
