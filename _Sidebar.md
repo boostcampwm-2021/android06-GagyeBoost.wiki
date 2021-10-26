@@ -1,3 +1,6 @@
+# Ground Rule
+[바로가기](https://cuddly-fir-e09.notion.site/39dffbe249be45599aac0e1db06d4c25)
+
 # Daily Scrum
 <details>
 <summary><b>Sprint1</b></summary>
