@@ -1,4 +1,4 @@
-## Daily Scrum
+# Daily Scrum
 <details>
 <summary><b>Sprint1</b></summary>
 
@@ -10,7 +10,7 @@
 <details>
 <summary><b>Sprint2</b></summary>
 
-- [Day2](https://cuddly-fir-e09.notion.site/211026-56500995d1b8412297de05092dce5de5)
+- [Day2]()
 - [Day3]()
 
 </details>
