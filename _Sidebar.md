@@ -20,5 +20,8 @@
 
 </details>
 
+# 회고록
+[바로가기](https://cuddly-fir-e09.notion.site/95556760a9114ebf849cfbe65822f27d)
+
 # Backlog
 [바로가기](https://docs.google.com/spreadsheets/d/1DGLHnlF7mAqhZZ-C_aFjou7Zl4KE4YrJlnghAUXCOyg/edit#gid=0)
