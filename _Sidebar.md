@@ -20,7 +20,7 @@
 
 </details>
 
-# 스프린트 계획 회의록
+# 🚀스프린트 계획 회의록
 [바로가기](https://cuddly-fir-e09.notion.site/147ebb670afc47149b3b2365ff4aa956)
 
 # 📝회고록
