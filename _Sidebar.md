@@ -1,7 +1,7 @@
 # 😎Ground Rule
 [바로가기](https://cuddly-fir-e09.notion.site/39dffbe249be45599aac0e1db06d4c25)
 
-# 프로젝트 관리 현황
+# ✈️프로젝트 관리 현황
 - [노션 로드맵](https://cuddly-fir-e09.notion.site/3290d8cbdd8b4635bd8e3e8abfe0470c?v=4f2e34607ff046d681e691760d075ffb)
 - [저장소 내 Project](https://github.com/boostcampwm-2021/android06-GagyeBoost/projects/1)
 
