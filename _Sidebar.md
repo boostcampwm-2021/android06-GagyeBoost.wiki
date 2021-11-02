@@ -19,7 +19,7 @@
 <details>
 <summary><b>Sprint2</b></summary>
 
-- [Day2]()
+- [Day2](https://cuddly-fir-e09.notion.site/2021-11-02-fee6ca99254d4ad3b6c878af23a1b668)
 - [Day3]()
 
 </details>
