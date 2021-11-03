@@ -1,7 +1,1 @@
-
-<details>
-<summary><b>Sprint1</b></summary>
-
-
-
-</details>
+[Sprint1](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1)
