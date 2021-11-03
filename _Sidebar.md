@@ -9,10 +9,10 @@
 <details>
 <summary><b>Sprint1</b></summary>
 
-- [Day2](https://cuddly-fir-e09.notion.site/211026-56500995d1b8412297de05092dce5de5)
-- [Day3](https://cuddly-fir-e09.notion.site/2021-10-27-0a5c55e3c66548fe82a3a741e456c016)
-- [Day4](https://cuddly-fir-e09.notion.site/2021-10-28-6802162cbd7f4d63b7ed9ac7990e1ac2)
-- [Day5](https://cuddly-fir-e09.notion.site/2021-10-29-d276ce84d7f24715b53a35fdd1c06cd1)
+- [Day2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#20211026-화)
+- [Day3](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#20211027-수)
+- [Day4](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#20211028-목)
+- [Day5](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#20211029-금)
 
 </details>
 
