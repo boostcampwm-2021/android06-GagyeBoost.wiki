@@ -9,10 +9,10 @@
 <details>
 <summary><b>Sprint1</b></summary>
 
-- [Day2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#20211026-화)
-- [Day3](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#20211027-수)
-- [Day4](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#20211028-목)
-- [Day5](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#20211029-금)
+- [Day2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#%EF%B8%8F-20211026-화)
+- [Day3](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#%EF%B8%8F-20211027-수)
+- [Day4](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#%EF%B8%8F-20211028-목)
+- [Day5](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum---Sprint1#%EF%B8%8F-20211029-금)
 
 </details>
 
