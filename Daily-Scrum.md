@@ -1,3 +1,7 @@
+
+<details>
+<summary><b>Sprint1</b></summary>
+
 ## 2021.10.26 (화) 
 ### **어제 한 일**
 
@@ -17,7 +21,7 @@
 - 모기가 괴롭혔다🦟
 - 날씨 좋다✈️
 
-## 21.10.27
+## 2021.10.27 (수)
 ### **어제 한 일**
 
 - 멘토님과의 만남
@@ -45,3 +49,4 @@
 - 구조 설계 - 패키지, Activity/Fragment 구조 등
 - Firebase App Distribution Tester 마스터님 추가
 
+</details>
