@@ -19,8 +19,8 @@
 <details>
 <summary><b>Sprint2</b></summary>
 
-- [Day2](https://cuddly-fir-e09.notion.site/2021-11-02-fee6ca99254d4ad3b6c878af23a1b668)
-- [Day3](https://cuddly-fir-e09.notion.site/2021-11-03-a1472745118a435cbc97c265ffd106e6)
+- [Day2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum-Sprint2#%EF%B8%8F-20211102-화)
+- [Day3](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum-Sprint2#%EF%B8%8F-20211103-수)
 
 </details>
 
