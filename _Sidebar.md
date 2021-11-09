@@ -25,6 +25,13 @@
 
 </details>
 
+<details>
+<summary><b>Sprint3</b></summary>
+
+- [Day2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum-Sprint3#%EF%B8%8F-20211109-화)
+
+</details>
+
 # 🚀스프린트 계획 회의록
 [바로가기](https://cuddly-fir-e09.notion.site/147ebb670afc47149b3b2365ff4aa956)
 
