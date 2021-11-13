@@ -35,11 +35,13 @@
 </details>
 
 # 🚀스프린트 계획 회의록
-- [Sprint2 계획 회의록](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Sprint2-계획-회의록)
-- [Sprint3 계획 회의록]()
+- [Sprint2 계획 회의록](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/👊-Sprint2-계획-회의록)
+- [Sprint3 계획 회의록](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/👊-Sprint3-계획-회의록)
 
 # 📝회고록
-[바로가기](https://cuddly-fir-e09.notion.site/95556760a9114ebf849cfbe65822f27d)
+- [Sprint1](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/✏%EF%B8%8F-Sprint1(211025-211029))
+- [Sprint2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/✏%EF%B8%8F-Sprint2(211101-211105))
+- [Sprint3](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/✏%EF%B8%8F-Sprint3(211108-211112))
 
 # 📂Backlog
 [바로가기](https://docs.google.com/spreadsheets/d/1DGLHnlF7mAqhZZ-C_aFjou7Zl4KE4YrJlnghAUXCOyg/edit#gid=0)
