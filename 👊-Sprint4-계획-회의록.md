@@ -16,7 +16,7 @@
 
 작년 네트워킹데이 프로젝트 발표 페이지 [보러가기](https://www.notion.so/EXHIBITIONS-5668c6c5c80e4c9ca6e6b72ffc17f723)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ee4bab84-4a5e-454c-a1fb-d8e38ea5c5e6/Untitled.png)
+
 
 - 기술 공유 준비!!
     - 데모 발표 영상 잘 준비하기
