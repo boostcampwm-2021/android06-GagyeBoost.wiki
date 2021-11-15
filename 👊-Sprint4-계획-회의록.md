@@ -28,9 +28,8 @@
 
 </aside>
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aa90a184-4ccf-4655-9dcf-e9d23a4f4ba3/Untitled.png)
+<img width="819" alt="스크린샷 2021-11-15 오전 11 37 22" src="https://user-images.githubusercontent.com/52355963/141713583-35f45b96-ee5d-44c7-b343-ed28cc8bd231.png">
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ed5a1ad2-13fa-43ca-8c07-928a2b955b0d/Untitled.png)
 
 - 내 픽은 2번!! pick me pick me pick 2 up ༼ つ ◕_◕ ༽つ - 내 픽이 떨어졌어,,,,
 - 3༼ つ ◕_◕ ༽つ
