@@ -34,6 +34,13 @@
 
 </details>
 
+<details>
+<summary><b>Sprint4</b></summary>
+
+- [Day2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum-Sprint4#-20211116-화)
+
+</details>
+
 # 🚀스프린트 계획 회의록
 - [Sprint2 계획 회의록](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/👊-Sprint2-계획-회의록)
 - [Sprint3 계획 회의록](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/👊-Sprint3-계획-회의록)
