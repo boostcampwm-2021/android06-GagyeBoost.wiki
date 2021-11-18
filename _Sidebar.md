@@ -39,6 +39,7 @@
 
 - [Day2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum-Sprint4#-20211116-화)
 - [Day3](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum-Sprint4#%EF%B8%8F-20211117-수)
+- [Day4](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum-Sprint4#%EF%B8%8F-211118-%EB%AA%A9)
 
 </details>
 
