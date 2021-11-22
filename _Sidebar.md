@@ -47,7 +47,7 @@
 - [Sprint2 계획 회의록](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/👊-Sprint2-계획-회의록)
 - [Sprint3 계획 회의록](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/👊-Sprint3-계획-회의록)
 - [Sprint4 계획 회의록](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/👊-Sprint4-계획-회의록)
-
+- [Sprint5 계획 회의록](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/%F0%9F%91%8A-Sprint5-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 # 📝회고록
 - [Sprint1](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/✏%EF%B8%8F-Sprint1-회고-(211025-211029))
 - [Sprint2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/✏%EF%B8%8F-Sprint2-회고-(211101-211105))
