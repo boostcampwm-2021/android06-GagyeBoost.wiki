@@ -65,7 +65,7 @@
 - [Sprint2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/✏%EF%B8%8F-Sprint2-회고-(211101-211105))
 - [Sprint3](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/✏%EF%B8%8F-Sprint3-회고-(211108-211112))
 - [Sprint4](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/✏%EF%B8%8F-Sprint4-회고-(211115-211119)) 
-- [Sprint5](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/%E2%9C%8F-Sprint5-%ED%9A%8C%EA%B3%A0-(211122---211126))
+- [Sprint5](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/✏%EF%B8%8F-Sprint5-회고-(211122---211126))
 
 # 📂Backlog
 [바로가기](https://docs.google.com/spreadsheets/d/1DGLHnlF7mAqhZZ-C_aFjou7Zl4KE4YrJlnghAUXCOyg/edit#gid=0)
