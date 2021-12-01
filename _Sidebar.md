@@ -56,6 +56,7 @@
 <summary><b>Sprint6</b></summary>
 
 - [Day2](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum-Sprint6#-20211130-화)
+- [Day3](https://github.com/boostcampwm-2021/android06-GagyeBoost/wiki/Daily-Scrum-Sprint6#-211201-%EC%88%98)
 
 </details>
 
